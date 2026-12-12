@@ -126,7 +126,7 @@
       overflow: hidden;
       min-height: 610px;
       display: grid;
-      grid-template-columns: 1.12fr .88fr;
+      grid-template-columns: minmax(0, 1.12fr) minmax(0, .88fr);
       background: #fffdf9;
       border: 1px solid var(--border);
       border-radius: 38px;
@@ -134,6 +134,7 @@
     }
 
     .hero-copy {
+      container-type: inline-size;
       padding: 70px 34px 54px 54px;
       display: flex;
       flex-direction: column;
@@ -157,9 +158,12 @@
     h1 {
       margin: 0;
       max-width: 690px;
-      font-size: clamp(2.8rem, 6vw, 5.5rem);
-      line-height: .97;
-      letter-spacing: -0.06em;
+      font-size: clamp(1.75rem, 4.2vw, 3.625rem);
+      font-size: clamp(1.75rem, 10.2cqi, 3.625rem);
+      line-height: 1.08;
+      letter-spacing: -0.03em;
+      text-wrap: balance;
+      overflow-wrap: anywhere;
     }
 
     .lead {
@@ -233,7 +237,7 @@
 
     .hero-photo-wrap {
       position: relative;
-      min-height: 554px;
+      align-self: start;
       margin: 28px 28px 28px 0;
       border-radius: 26px;
       overflow: hidden;
@@ -251,9 +255,8 @@
 
     .hero-photo {
       width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: center 22%;
+      height: auto;
+      aspect-ratio: 867 / 1280;
       display: block;
     }
 
@@ -515,7 +518,7 @@
 
     .content-grid {
       display: grid;
-      grid-template-columns: 1fr;
+      grid-template-columns: minmax(0, 1fr);
       gap: 20px;
     }
 
@@ -936,7 +939,7 @@
 
     @media (max-width: 900px) {
       .hero-shell {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
       }
 
       .hero-copy {
@@ -944,8 +947,8 @@
       }
 
       .hero-photo-wrap {
-        min-height: 420px;
-        margin: 0 26px 26px;
+        width: min(calc(100% - 52px), 30rem);
+        margin: 0 auto 26px;
       }
 
       .hero-photo-wrap::before {
@@ -1003,10 +1006,6 @@
         padding: 34px 20px 24px;
       }
 
-      h1 {
-        font-size: 3rem;
-      }
-
       .lead {
         font-size: 1.05rem;
       }
@@ -1016,13 +1015,9 @@
       }
 
       .hero-photo-wrap {
-        min-height: 340px;
-        margin: 0 14px 14px;
+        width: min(calc(100% - 28px), 30rem);
+        margin-bottom: 14px;
         border-radius: 20px;
-      }
-
-      .hero-photo {
-        object-position: 52% 20%;
       }
 
       .photo-caption {
@@ -1100,6 +1095,10 @@
       .panel,
       .contact-card {
         padding: 23px;
+      }
+
+      .content-grid {
+        overflow-wrap: anywhere;
       }
 
       .mobile-bar {

@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="{{lang}}">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  {{{seo}}}
+  <link rel="stylesheet" href="/assets/home.css" />
+  <script src="/assets/page.js" defer></script>
+  <script src="/assets/home.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <span class="brand-name">{{doctor_name}}</span>
+        <span class="brand-title">{{doctor_title}}</span>
+      </div>
+
+      <div class="nav-right">
+        <nav class="languages" aria-label="{{languageSwitcher}}">
+          {{{languageLinks}}}
+        </nav>
+        <a class="call-small" href="tel:+306974521498">{{call}}</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero-shell">
+          <div class="hero-copy">
+            <div class="eyebrow">{{eyebrow}}</div>
+            <h1>{{title}}</h1>
+            <p class="lead">{{lead}}</p>
+
+            <div class="facts">
+              <span class="fact">{{fact1}}</span>
+              <span class="fact">{{fact2}}</span>
+              <span class="fact">{{fact3}}</span>
+              <span class="fact">{{fact4}}</span>
+            </div>
+
+            <div class="hero-actions">
+              <a class="button primary" href="tel:+306974521498">{{call}}</a>
+              <a class="button whatsapp" href="https://wa.me/306974521498" target="_blank" rel="noopener">WhatsApp</a>
+              <a class="button viber" href="viber://chat?number=%2B306974521498">Viber</a>
+            </div>
+          </div>
+
+          <div class="hero-photo-wrap">
+            <img class="hero-photo" src="/assets/ioannis-kotidis-portrait.jpg" width="867" height="1280" alt="{{doctor_name}}" />
+            <div class="photo-caption">
+              <strong>{{doctor_name}}</strong>
+              <span>{{doctor_title}}</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container map-section">
+        <div class="map-copy">
+          <h2 class="section-title">{{athens_title}}</h2>
+          <div class="map-note">{{athens_note}}</div>
+          <div class="map-features">
+            <div class="map-feature">
+              <strong>{{map_feature1_title}}</strong>
+              <span>{{map_feature1_text}}</span>
+            </div>
+            <div class="map-feature">
+              <strong>{{map_feature2_title}}</strong>
+              <span>{{map_feature2_text}}</span>
+            </div>
+            <div class="map-feature">
+              <strong>{{map_feature3_title}}</strong>
+              <span>{{map_feature3_text}}</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="map-card">
+          <iframe
+            title="{{mapTitle}}"
+            src="https://www.google.com/maps?q=Athens%20Riviera%2C%20Greece&z=11&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen>
+          </iframe>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container content-grid">
+        <div class="about-card">
+          <h2 class="section-title">{{about_title}}</h2>
+          <p>{{about_text}}</p>
+          <div class="about-points">
+            <div class="about-point">{{about_point1}}</div>
+            <div class="about-point">{{about_point3}}</div>
+          </div>
+          <div class="emergency"><strong>{{emergency_title}}</strong><span>{{emergency_text}}</span></div>
+        </div>
+
+        <div class="info-card" id="information">
+          <h2 class="section-title">{{useful_title}}</h2>
+          <p>{{useful_text}}</p>
+
+          <div class="info-list">
+            {{{articleCards}}}
+          </div>
+
+          <div class="article-carousel-controls" role="group" aria-label="{{carouselLabel}}" hidden>
+            <button class="carousel-arrow carousel-prev" type="button" aria-label="{{previousArticle}}">←</button>
+            <div class="carousel-dots" role="group" aria-label="{{chooseArticle}}">
+              {{{carouselDots}}}
+            </div>
+            <button class="carousel-arrow carousel-next" type="button" aria-label="{{nextArticle}}">→</button>
+          </div>
+
+          <p class="more-information"><a class="all-articles-link" href="{{catalogPath}}">{{more_information}}</a></p>
+
+          <a class="pharmacy-box" id="pharmacies" href="/hospitals/">
+            <div class="pharmacy-intro">
+              <div class="pharmacy-symbol" aria-hidden="true"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M20 10c0 6-8 11-8 11S4 16 4 10a8 8 0 1 1 16 0Z"/><path d="M12 6v8m-4-4h8"/></svg></div>
+              <div>
+                <span class="duty-location">{{hospital_text}}</span>
+                <h3>{{hospital_title}}</h3>
+                <p>{{hospital_service_text}}</p>
+              </div>
+            </div>
+            <span class="duty-open">{{hospital_open}}</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <div class="contact-card">
+          <div>
+            <h2 class="section-title">{{contact_title}}</h2>
+            <p class="section-intro">{{contact_text}}</p>
+
+            <div class="hero-actions">
+              <a class="button primary" href="tel:+306974521498">{{call}}</a>
+              <a class="button whatsapp" href="https://wa.me/306974521498" target="_blank" rel="noopener">WhatsApp</a>
+              <a class="button viber" href="viber://chat?number=%2B306974521498">Viber</a>
+            </div>
+          </div>
+
+          <div class="contact-list">
+            <a class="contact-item" href="tel:+306974521498">
+              <strong>{{phone_label}}</strong>
+              +30 697 452 1498
+            </a>
+
+            <a class="contact-item" href="mailto:ioanniskotidism@gmail.com">
+              <strong>{{email}}</strong>
+              ioanniskotidism@gmail.com
+            </a>
+
+            <div class="contact-item">
+              <strong>{{availability_label}}</strong>
+              <span>{{availability}}</span>
+            </div>
+          </div>
+        </div>
+
+        <p class="disclaimer">{{disclaimer}}</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      © <span id="year">2026</span> {{doctor_name}}. <span>{{rights}}</span>
+    </div>
+  </footer>
+
+  <div class="mobile-bar">
+    <a href="tel:+306974521498">{{mobile_call}}</a>
+    <a href="https://wa.me/306974521498" target="_blank" rel="noopener">WhatsApp</a>
+    <a href="viber://chat?number=%2B306974521498">Viber</a>
+  </div>
+
+</body>
+</html>

@@ -1,7 +1,21 @@
 {
   "name": "site",
   "compatibility_date": "2026-10-27",
+  "main": "_src/legacy-worker.mjs",
+  "build": {
+    "command": "node _src/build.mjs",
+    "watch_dir": ["_src", "hospitals"]
+  },
   "assets": {
-    "directory": "./"
+    "directory": "./",
+    "binding": "ASSETS",
+    "run_worker_first": [
+      "/articles/article",
+      "/articles/article.html",
+      "/articles/article/",
+      "/articles/how-to-buy-antibiotics-in-greece",
+      "/articles/how-to-buy-antibiotics-in-greece.html",
+      "/index.*"
+    ]
   }
 }

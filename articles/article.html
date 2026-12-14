@@ -1,75 +1,30 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Practical medical guidance for travellers in Greece." />
-  <title>Travel health guide — Ioannis Kotidis</title>
-  <link rel="stylesheet" href="article.css?v=20261108" />
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex" />
+  <title>Travel health guides — Ioannis Kotidis</title>
 </head>
 <body>
-  <header>
-    <div class="container nav">
-      <a class="brand" href="../index.html">
-        <strong id="doctor-name">Ioannis Kotidis</strong>
-        <span id="doctor-title">Medical doctor</span>
-      </a>
-      <div class="nav-right">
-        <div class="languages" aria-label="Language">
-          <button class="lang-btn active" type="button" data-lang="en">EN</button>
-          <button class="lang-btn" type="button" data-lang="el">EL</button>
-          <button class="lang-btn" type="button" data-lang="ru">RU</button>
-        </div>
-        <a class="call-small" href="tel:+306974521498" id="header-call">Call now</a>
-      </div>
-    </div>
-  </header>
-
   <main>
-    <div class="container">
-      <a class="back-link" href="./" id="back-link">← Back to useful information</a>
-
-      <article class="article-shell">
-        <div class="article-hero">
-          <h1 id="article-title">Health guide</h1>
-          <p class="article-intro" id="article-intro"></p>
-          <figure class="article-media hero-media" id="hero-media" hidden>
-            <img id="hero-image" src="" alt="" />
-            <figcaption id="hero-caption"></figcaption>
-          </figure>
-        </div>
-
-        <div class="article-body">
-          <div class="content-grid" id="content-grid"></div>
-
-          <div class="emergency-panel">
-            <strong id="emergency-title">Emergency medical care in Greece</strong>
-            <span id="emergency-text">For a life-threatening emergency, call 112 or 166 immediately.</span>
-          </div>
-
-          <div class="actions">
-            <a class="action primary" href="tel:+306974521498" id="call-doctor">Call the doctor</a>
-            <a class="action" href="../index.html#pharmacies" id="pharmacy-link">Find an on-duty pharmacy</a>
-            <a class="action danger" href="tel:112" id="emergency-link">Emergency: 112</a>
-          </div>
-
-          <p class="note" id="medical-note">This general information does not replace a medical examination.</p>
-
-          <div class="sources">
-            <strong id="sources-title">Patient information sources</strong>
-            <div class="source-links" id="source-links"></div>
-          </div>
-        </div>
-      </article>
-    </div>
+    <h1>Travel health guides</h1>
+    <p>Choose the article you were looking for.</p>
+    <ul>
+      <li><a href="/articles/ear-pain-while-on-vacation/" data-topic="ear">Ear pain while on vacation</a></li>
+      <li><a href="/articles/how-to-buy-antibiotics-in-greece/" data-topic="antibiotics">How to Buy Antibiotics in Greece</a></li>
+    </ul>
+    <p><a href="/articles/" id="catalog">All articles</a></p>
   </main>
-
-  <footer>
-    <div class="container">© <span id="year"></span> Ioannis Kotidis</div>
-  </footer>
-
-  <script src="antibiotics-content.js?v=20261108c"></script>
-  <script src="article-content.js?v=20261108c"></script>
+  <script>
+    const query = new URLSearchParams(location.search);
+    const topic = query.get("topic");
+    const link = [...document.querySelectorAll("[data-topic]")].find((link) => link.dataset.topic === topic);
+    const destination = new URL((link || document.getElementById("catalog")).href);
+    query.delete("topic");
+    destination.search = query.toString();
+    destination.hash = location.hash;
+    location.replace(destination);
+  </script>
 </body>
 </html>
-

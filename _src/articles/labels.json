@@ -1,0 +1,71 @@
+{
+  "en": {
+    "language": "Language",
+    "doctorName": "Ioannis Kotidis",
+    "doctorTitle": "Medical doctor",
+    "call": "Call now",
+    "back": "← Back to useful information",
+    "emergencyTitle": "Emergency medical care in Greece",
+    "emergencyText": "For a life-threatening emergency, call 112 or 166 immediately.",
+    "callDoctor": "Call the doctor",
+    "pharmacy": "Find an on-duty pharmacy",
+    "emergency": "Emergency: 112",
+    "note": "This general information does not replace a medical examination. Follow medicine labels and consider your personal contraindications.",
+    "sources": "Patient information sources",
+    "catalog": {
+      "title": "Travel health in Greece",
+      "intro": "Practical guides to medicines, pharmacies and common health problems on holiday.",
+      "description": "Travel health guides for Greece. Read about medicines, prescriptions, pharmacies and common health problems on holiday.",
+      "read": "Read the guide",
+      "back": "← Back to home",
+      "emergency": "Emergency medical care",
+      "emergencyText": "For a life-threatening emergency, call 112 or 166 immediately."
+    }
+  },
+  "el": {
+    "language": "Γλώσσα",
+    "doctorName": "Ιωάννης Κοτίδης",
+    "doctorTitle": "Ιατρός",
+    "call": "Καλέστε τώρα",
+    "back": "← Επιστροφή στις χρήσιμες πληροφορίες",
+    "emergencyTitle": "Επείγουσα ιατρική βοήθεια στην Ελλάδα",
+    "emergencyText": "Σε απειλητικό για τη ζωή περιστατικό, καλέστε αμέσως 112 ή 166.",
+    "callDoctor": "Καλέστε τον ιατρό",
+    "pharmacy": "Βρείτε εφημερεύον φαρμακείο",
+    "emergency": "Επείγον: 112",
+    "note": "Αυτές οι γενικές πληροφορίες δεν αντικαθιστούν την ιατρική εξέταση. Ακολουθείτε τις οδηγίες των φαρμάκων και λαμβάνετε υπόψη τις προσωπικές αντενδείξεις.",
+    "sources": "Πηγές ενημέρωσης ασθενών",
+    "catalog": {
+      "title": "Υγεία για ταξιδιώτες στην Ελλάδα",
+      "intro": "Πρακτικοί οδηγοί για φάρμακα, φαρμακεία και συχνά προβλήματα υγείας στις διακοπές.",
+      "description": "Ιατρικοί οδηγοί για ταξιδιώτες στην Ελλάδα με πληροφορίες για φάρμακα, συνταγές, φαρμακεία και συχνά προβλήματα υγείας στις διακοπές.",
+      "read": "Διαβάστε τον οδηγό",
+      "back": "← Στην αρχική σελίδα",
+      "emergency": "Επείγουσα ιατρική βοήθεια",
+      "emergencyText": "Σε απειλητικό για τη ζωή περιστατικό, καλέστε αμέσως 112 ή 166."
+    }
+  },
+  "ru": {
+    "language": "Язык",
+    "doctorName": "Иоаннис Котидис",
+    "doctorTitle": "Врач-терапевт",
+    "call": "Позвонить",
+    "back": "← Вернуться к полезной информации",
+    "emergencyTitle": "Экстренная медицинская помощь в Греции",
+    "emergencyText": "При угрозе жизни немедленно звоните 112 или 166.",
+    "callDoctor": "Позвонить врачу",
+    "pharmacy": "Найти дежурную аптеку",
+    "emergency": "Экстренно: 112",
+    "note": "Эта общая информация не заменяет медицинский осмотр. Соблюдайте инструкции к лекарствам и учитывайте личные противопоказания.",
+    "sources": "Источники информации для пациентов",
+    "catalog": {
+      "title": "Здоровье в поездке по Греции",
+      "intro": "Памятки о лекарствах, аптеках и частых проблемах со здоровьем в отпуске.",
+      "description": "Медицинские памятки для путешественников в Греции. Советы о лекарствах, рецептах, аптеках и частых проблемах со здоровьем в отпуске.",
+      "read": "Читать памятку",
+      "back": "← На главную",
+      "emergency": "Экстренная медицинская помощь",
+      "emergencyText": "При угрозе жизни немедленно звоните 112 или 166."
+    }
+  }
+}

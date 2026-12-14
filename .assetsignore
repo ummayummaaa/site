@@ -1,7 +1,10 @@
 # Keep unpublished sources and repository configuration out of Cloudflare static assets.
 _drafts/
+_src/
+README.md
 _config.yml
 .git/
+.gitignore
 .assetsignore
 wrangler.jsonc
 .wrangler/

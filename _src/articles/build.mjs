@@ -28,6 +28,7 @@ function layout({ lang, path, alternateLanguages, head, stylesheet, content, bod
   ${head}
   ${stylesheet}
   <script src="/assets/page.js" defer></script>
+  <script defer src="/assets/opt-in-analytics-v1.js"></script>
 </head>
 <body${bodyClass ? ` class="${bodyClass}"` : ""}>
   <header>
@@ -53,6 +54,7 @@ function layout({ lang, path, alternateLanguages, head, stylesheet, content, bod
 
   <footer>
     <div class="container">© <span id="year">2026</span> Ioannis Kotidis</div>
+    <div id="analytics-options"></div>
   </footer>
 </body>
 </html>
